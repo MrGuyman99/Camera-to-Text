@@ -5,10 +5,10 @@
 - Download the repository
 - Open the terminal
 - Type the following commands
-'''
+``` bash
 cargo build
 cargo run -- -s [insert scale]
-'''
+```
 (Please note -s is optional, the default scale is 7)
 
 ### Please Enjoy!

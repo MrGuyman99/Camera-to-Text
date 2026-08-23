@@ -7,7 +7,7 @@
 - Type the following commands
 ``` bash
 cargo build
-cargo run -- -s [insert scale]
+cargo run --release -- -s [insert scale]
 ```
 (Please note -s is optional, the default scale is 7)
 
